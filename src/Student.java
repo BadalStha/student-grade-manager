@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Student {
     public String name;
@@ -45,8 +44,6 @@ public class Student {
         }
         return grade;
     }
-
-    Student sc = new Student(name);
 
 
 
